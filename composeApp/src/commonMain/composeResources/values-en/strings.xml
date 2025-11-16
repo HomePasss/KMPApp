@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">HomePass</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_investments">Investments</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_login">Log In</string>
+    <string name="auth_register">Register</string>
+    <string name="auth_name">Name</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_login_button">Log In</string>
+    <string name="auth_register_button">Sign Up</string>
+    <string name="auth_invalid_credentials">Invalid credentials</string>
+    <string name="auth_registration_success">Registration successful</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Welcome,</string>
+    <string name="home_total_portfolio">Total Portfolio</string>
+    <string name="home_portfolio_change">+$%1$s (%2$s%%)</string>
+    <string name="home_favorites">Favorites</string>
+    <string name="home_all">All</string>
+    <string name="home_from">From</string>
+    <string name="home_available_percent">%1$d%% Available</string>
+    <string name="home_featured_listings">Featured Properties</string>
+    <string name="home_featured_coming_soon">Featured properties coming soon</string>
+
+    <!-- Search Screen -->
+    <string name="search_hint">City, district, property...</string>
+    <string name="search_searching">Searching...</string>
+    <string name="search_no_results">No results found</string>
+    <string name="search_try_again">Try changing your query</string>
+    <string name="search_start_searching">Start searching</string>
+    <string name="search_enter_location">Enter an address, city, or property type</string>
+    <string name="search_results">Search Results (%d)</string>
+    <string name="search_found_objects">Found %1$d properties</string>
+    <string name="search_sort_by_popularity">By popularity</string>
+    <string name="search_sort_by_price_low">By price: low to high</string>
+    <string name="search_sort_by_price_high">By price: high to low</string>
+    <string name="search_sort_by_newest">Newest first</string>
+    <string name="search_filter_type">Type</string>
+    <string name="search_filter_price">Price</string>
+    <string name="search_filter_all">All</string>
+    <string name="search_filter_whole">Whole Ownership</string>
+    <string name="search_filter_fractional">Fractional Ownership</string>
+
+    <!-- Portfolio Screen -->
+    <string name="portfolio_title">Portfolio</string>
+    <string name="portfolio_total_value">Total Portfolio Value</string>
+    <string name="portfolio_investments">Investments (%1$d)</string>
+    <string name="portfolio_property_shares">Property Shares (%1$d)</string>
+    <string name="portfolio_empty">Your portfolio is empty</string>
+    <string name="portfolio_start_investing">Start investing in real estate</string>
+    <string name="portfolio_invested">Invested: $%s</string>
+    <string name="portfolio_date">Date: %s</string>
+    <string name="portfolio_share_percentage">Share: %s%%</string>
+    <string name="portfolio_current_value">Value: $%s</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_personal_info">Personal Information</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_role">Role</string>
+    <string name="profile_logout">Log Out</string>
+    <string name="profile_user_not_found">User not found</string>
+    <string name="profile_refresh">Refresh</string>
+    <string name="profile_auth_required">You need to be logged in to view your profile</string>
+    <string name="profile_login_button">Log In</string>
+    <string name="profile_total_value_title">Total value</string>
+    <string name="profile_portfolio_dynamics">Portfolio dynamics</string>
+    <string name="profile_asset_distribution">Asset distribution</string>
+    <string name="profile_my_objects">My objects</string>
+    <string name="profile_asset_residential">Residential real estate</string>
+    <string name="profile_asset_commercial">Commercial real estate</string>
+    <string name="profile_asset_land">Land plots</string>
+    <string name="profile_asset_parking">Parking lots</string>
+    <string name="profile_chart_placeholder">Dynamics chart</string>
+    <string name="profile_share">Share</string>
+    <string name="profile_monthly_income">Income/month</string>
+    <string name="profile_details">Details</string>
+    <string name="profile_total_income">Total income</string>
+    <string name="profile_per_month">per month</string>
+    <string name="profile_objects">Objects</string>
+    <string name="profile_in_portfolio">in portfolio</string>
+    <string name="profile_asset_legend">%1$s - %2$d%%</string>
+
+    <!-- Property Details Screen -->
+    <string name="details_title">Property Details</string>
+    <string name="details_bedrooms">Bedrooms</string>
+    <string name="details_area">Area</string>
+    <string name="details_yield">Yield</string>
+    <string name="details_investment_info">Investment Information</string>
+    <string name="details_min_share">Minimum Share</string>
+    <string name="details_from">From</string>
+    <string name="details_current_investors">Current investors</string>
+    <string name="details_available">Available</string>
+    <string name="details_projected_income">Projected income/year</string>
+    <string name="details_description">Description</string>
+    <string name="details_full_purchase">Full purchase</string>
+    <string name="details_invest">Invest</string>
+
+    <!-- Invest Screen -->
+    <string name="invest_title">Investment</string>
+    <string name="invest_amount">Investment Amount</string>
+    <string name="invest_min_amount">Minimum amount: %1$s</string>
+    <string name="invest_confirm">Confirm Investment</string>
+    <string name="invest_estimated_share">Estimated Share</string>
+    <string name="invest_estimated_income">Estimated Income/Year</string>
+
+    <!-- Investment Flow Screen -->
+    <string name="invest_flow_choose_share">Choose Share</string>
+    <string name="invest_flow_choose_share_subtitle">Determine the size of your investment in the property</string>
+    <string name="invest_flow_continue">Continue</string>
+    <string name="invest_flow_review_title">Document Review</string>
+    <string name="invest_flow_review_subtitle">Make sure all information is correct</string>
+    <string name="invest_flow_payment_title">Payment</string>
+    <string name="invest_flow_payment_subtitle">Choose payment method</string>
+    <string name="invest_flow_confirm_payment">Confirm Payment</string>
+    <string name="invest_flow_share_ownership">Share of Ownership</string>
+    <string name="invest_flow_investment_details">Investment Details</string>
+    <string name="invest_flow_documents">Documents</string>
+    <string name="invest_flow_security_message">All payments are protected and processed through a secure connection</string>
+    <string name="invest_flow_card_data">Card Data</string>
+    <string name="invest_flow_card_number">Card Number</string>
+    <string name="invest_flow_card_number_placeholder">1234 5678 9012 3456</string>
+    <string name="invest_flow_card_number_error">Only Visa and MasterCard are supported</string>
+    <string name="invest_flow_card_expiry">Expiry Date</string>
+    <string name="invest_flow_card_expiry_placeholder">MM/YY</string>
+    <string name="invest_flow_card_expiry_error">Format: MM/YY</string>
+    <string name="invest_flow_card_cvv">CVV</string>
+    <string name="invest_flow_card_cvv_placeholder">123</string>
+    <string name="invest_flow_card_cvv_error">3 digits</string>
+    <string name="invest_flow_card_holder_name">Card Holder Name</string>
+    <string name="invest_flow_card_holder_name_placeholder">IVAN IVANOV</string>
+    <string name="invest_flow_close">Close</string>
+    <string name="invest_flow_total_cost">Total Cost</string>
+    <string name="invest_flow_object">Property</string>
+    <string name="invest_flow_share">Share</string>
+    <string name="invest_flow_amount">Amount</string>
+    <string name="invest_flow_platform_commission">Platform Commission</string>
+    <string name="invest_flow_total_to_pay">Total to Pay</string>
+    <string name="invest_flow_investment_amount">Investment Amount</string>
+    <string name="invest_flow_income_per_year">Income per Year</string>
+    <string name="invest_flow_income_per_month">Income per Month</string>
+    <string name="invest_flow_payment_apple_pay">Apple Pay</string>
+    <string name="invest_flow_payment_recommended">Recommended</string>
+    <string name="invest_flow_payment_bank_card">Bank Card</string>
+    <string name="invest_flow_payment_bank_transfer">Bank Transfer</string>
+    <string name="invest_flow_document_ownership">Shared Ownership Agreement</string>
+    <string name="invest_flow_document_egrn">EGRN Extract</string>
+    <string name="invest_flow_document_technical">Technical Documentation</string>
+    <string name="invest_flow_card_type_visa">Visa</string>
+    <string name="invest_flow_card_type_mastercard">MasterCard</string>
+    <string name="common_square_meters">m²</string>
+
+    <!-- Investment Success Screen -->
+    <string name="invest_success_title">Investment Completed!</string>
+    <string name="invest_success_message">Congratulations! You have successfully become a co-owner of real estate. Documents have been sent to your email.</string>
+    <string name="invest_success_go_to_portfolio">Go to Portfolio</string>
+    <string name="invest_success_share">Share</string>
+    <string name="invest_success_your_share">Your Share</string>
+
+    <!-- Investments Screen -->
+    <string name="investments_search_hint">Search companies...</string>
+    <string name="investments_companies_found">Companies found: %1$d</string>
+    <string name="investments_no_results">No companies found</string>
+    <string name="investments_try_again">Try changing your query</string>
+    <string name="investments_expected_return">Return: %1$s%%</string>
+    <string name="investments_investors">%1$s investors</string>
+    <string name="investments_min_investment">Min. Investment</string>
+    <string name="investments_projects_completed">Projects: %1$d/%2$d</string>
+    <string name="investments_loading">Loading...</string>
+    <string name="investments_error">Error</string>
+    <string name="investments_search">Search</string>
+    <string name="investments_clear">Clear</string>
+
+    <!-- Construction Company Details Screen -->
+    <string name="company_details_about">About</string>
+    <string name="company_details_invest">Invest</string>
+    <string name="company_details_investment_progress">Investment Progress</string>
+    <string name="company_details_investors">Investors</string>
+    <string name="company_details_location">Location</string>
+    <string name="company_details_min_investment">Minimum Investment</string>
+    <string name="company_details_projects">Projects</string>
+    <string name="company_details_rating">Rating</string>
+    <string name="company_details_statistics">Statistics</string>
+    <string name="company_details_expected_return">Expected Return</string>
+
+    <!-- Common -->
+    <string name="common_price">$%s</string>
+    <string name="common_currency_rubles">$%s</string>
+    <string name="guest">Guest</string>
+</resources>
